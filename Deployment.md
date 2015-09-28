@@ -8,3 +8,7 @@ Most of this can be done by just using a pre-made snapshot.
 
 ## Deployment
 To Do
+
+## Considerations for Larger Deployment
+* VPN between servers
+* [PM2](https://github.com/Unitech/pm2)
