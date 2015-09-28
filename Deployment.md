@@ -4,7 +4,7 @@
 Most of this can be done by just using a pre-made snapshot.
 * [Initial Server Setup](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
 * [Additional Setup Steps](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers)
-* [Setup Node for Production](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-14-04)
+* [Setup Node for Production](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-14-04) (Use a PPA to avoid having to update manually)
 
 ## Deployment
 To Do
