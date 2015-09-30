@@ -23,6 +23,9 @@ Most of this can be done by just using a pre-made snapshot.
 * Once that command is run, you may need to edit the home folder in `/etc/init.d/pm2-init.sh` to point to `/var/node`
 * All pm2 commands should be run as this user.
 
+### Setup Nginx
+To Do
+
 ## Deployment
 To Do
 
