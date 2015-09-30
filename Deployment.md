@@ -4,7 +4,7 @@
 Most of this can be done by just using a pre-made snapshot.
 * [Initial Server Setup](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
 * [Additional Setup Steps](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers)
-* Setup a user to run the node server under `sudo adduser --system --group --disabled-password --shell /bin/bash --no-create-home`
+* Setup a user to run the node server under `sudo adduser --disabled-password --system --group --home /var/node --shell /bin/bash node`
 
 ### Setup Database
 * Run the command `sudo apt-get install mysql-server` to install the MySQL server. Enter a strong password for the root user.
