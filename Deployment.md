@@ -7,8 +7,6 @@ Most of this can be done by just using a pre-made snapshot.
 
 ### Setup User
 * Setup a user to run the node server under `sudo adduser --disabled-password --system --group --home /var/node --shell /bin/bash node`
-* Create a key to login to the `node` user with `ssh-keygen -t rsa -b 4096 -C "username@domainname"`
-* As a user with sudo privleges run the command ` cat ~/.ssh/id_rsa.pub | sudo -H -u node bash -c "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"` to copy over your public key to the `node` user to login.
 
 ### Setup Database
 * Run the command `sudo apt-get install mysql-server` to install the MySQL server. Enter a strong password for the root user.
