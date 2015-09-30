@@ -18,8 +18,10 @@ Most of this can be done by just using a pre-made snapshot.
 
 ### Setup Node.js
 * [Setup Node for Production](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-14-04) (Use a PPA to avoid having to update manually)
-
-Run PM2 as a seperate user
+* Login to the seperate user for running node applications with `sudo su node`
+* Run the command `pm2 startup ubuntu` to get a command that should be run as root to start the application
+* Once that command is run, you may need to edit the home folder in `/etc/init.d/pm2-init.sh` to point to `/var/node`
+* All pm2 commands should be run as this user.
 
 ## Deployment
 To Do
