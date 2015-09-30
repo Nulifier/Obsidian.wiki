@@ -16,6 +16,8 @@ Most of this can be done by just using a pre-made snapshot.
 ### Setup Node.js
 * [Setup Node for Production](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-14-04) (Use a PPA to avoid having to update manually)
 
+Run PM2 as a seperate user
+
 ## Deployment
 To Do
 
